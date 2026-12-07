@@ -1,0 +1,61 @@
+sku_id,demand_value,share,cum_share,abc_class,rank,product_name,category,supplier_id
+SKU-029,9595240.0,0.1614,0.1614,A,1,Spice Mix Masala 500g,Packaged Foods,SUP-09
+SKU-004,4355781.0,0.0733,0.2346,A,2,Coconut Hair Oil 500ml,Personal Care,SUP-04
+SKU-025,4213648.0,0.0709,0.3055,A,3,Toor Dal 1kg,Packaged Foods,SUP-05
+SKU-006,3476088.0,0.0585,0.364,A,4,Body Lotion 400ml,Personal Care,SUP-06
+SKU-008,2831220.0,0.0476,0.4116,A,5,Deodorant Spray 150ml,Personal Care,SUP-08
+SKU-036,2809904.0,0.0473,0.4588,A,6,Soft Drink 2L x6,Beverages,SUP-06
+SKU-001,2220028.0,0.0373,0.4962,A,7,Herbal Shampoo 340ml,Personal Care,SUP-01
+SKU-014,2122110.0,0.0357,0.5319,A,8,Floor Cleaner 2L,Home Care,SUP-04
+SKU-034,1626816.0,0.0274,0.5592,A,9,Health Drink 1kg,Beverages,SUP-04
+SKU-027,1490281.0,0.0251,0.5843,A,10,Tomato Ketchup 1kg,Packaged Foods,SUP-07
+SKU-041,1413675.0,0.0238,0.6081,A,11,Mixer Grinder 750W,Kitchen Appliances,SUP-01
+SKU-017,1264671.0,0.0213,0.6293,A,12,Fabric Softener 1L,Home Care,SUP-07
+SKU-039,1189000.0,0.02,0.6493,A,13,Buttermilk 200ml x12,Beverages,SUP-09
+SKU-051,1181754.0,0.0199,0.6692,A,14,LED Bulb 9W x4,Electrical & Lighting,SUP-01
+SKU-002,1038240.0,0.0175,0.6867,A,15,Aloe Face Wash 150ml,Personal Care,SUP-02
+SKU-037,853620.0,0.0144,0.701,B,16,Green Tea 100 bags,Beverages,SUP-07
+SKU-020,831402.0,0.014,0.715,B,17,Air Freshener 240ml,Home Care,SUP-10
+SKU-015,820640.0,0.0138,0.7288,B,18,Toilet Cleaner 1L,Home Care,SUP-05
+SKU-009,764218.0,0.0129,0.7416,B,19,Hand Wash Refill 750ml,Personal Care,SUP-09
+SKU-040,762403.0,0.0128,0.7545,B,20,Lemon Squash 750ml,Beverages,SUP-10
+SKU-032,752192.0,0.0127,0.7671,B,21,Instant Coffee 200g,Beverages,SUP-02
+SKU-042,711588.0,0.012,0.7791,B,22,Electric Kettle 1.5L,Kitchen Appliances,SUP-02
+SKU-060,655600.0,0.011,0.7901,B,23,LED Strip 5m,Electrical & Lighting,SUP-10
+SKU-028,625704.0,0.0105,0.8006,B,24,Biscuits Family Pack,Packaged Foods,SUP-08
+SKU-052,623979.0,0.0105,0.8111,B,25,LED Batten 20W,Electrical & Lighting,SUP-02
+SKU-057,610026.0,0.0103,0.8214,B,26,AA Batteries 10-pack,Electrical & Lighting,SUP-07
+SKU-024,563013.0,0.0095,0.8309,B,27,Cooking Oil 5L,Packaged Foods,SUP-04
+SKU-011,553158.0,0.0093,0.8402,B,28,Detergent Powder 4kg,Home Care,SUP-01
+SKU-044,523956.0,0.0088,0.849,B,29,Pressure Cooker 5L,Kitchen Appliances,SUP-04
+SKU-048,520416.0,0.0088,0.8577,B,30,Rice Cooker 1.8L,Kitchen Appliances,SUP-08
+SKU-016,509030.0,0.0086,0.8663,B,31,Glass Cleaner 500ml,Home Care,SUP-06
+SKU-059,502251.0,0.0084,0.8747,B,32,Wall Switch Set,Electrical & Lighting,SUP-09
+SKU-018,480816.0,0.0081,0.8828,B,33,Dish Bar 3x200g,Home Care,SUP-08
+SKU-055,437980.0,0.0074,0.8902,B,34,Table Lamp LED,Electrical & Lighting,SUP-05
+SKU-033,408944.0,0.0069,0.8971,B,35,Fruit Juice 1L x6,Beverages,SUP-03
+SKU-023,392522.0,0.0066,0.9037,C,36,Instant Noodles 12-pack,Packaged Foods,SUP-03
+SKU-049,358924.0,0.006,0.9097,C,37,Steel Water Bottle 1L,Kitchen Appliances,SUP-09
+SKU-047,346710.0,0.0058,0.9155,C,38,Hand Blender 300W,Kitchen Appliances,SUP-07
+SKU-053,342517.0,0.0058,0.9213,C,39,Extension Board 4-socket,Electrical & Lighting,SUP-03
+SKU-056,341250.0,0.0057,0.927,C,40,Emergency Light,Electrical & Lighting,SUP-06
+SKU-019,340696.0,0.0057,0.9328,C,41,Mosquito Repellent Refill,Home Care,SUP-09
+SKU-054,333180.0,0.0056,0.9384,C,42,Ceiling Fan 1200mm,Electrical & Lighting,SUP-04
+SKU-026,323046.0,0.0054,0.9438,C,43,Breakfast Oats 1kg,Packaged Foods,SUP-06
+SKU-035,269790.0,0.0045,0.9483,C,44,Packaged Water 1L x12,Beverages,SUP-05
+SKU-046,268280.0,0.0045,0.9528,C,45,Sandwich Maker,Kitchen Appliances,SUP-06
+SKU-043,258630.0,0.0043,0.9572,C,46,Induction Cooktop,Kitchen Appliances,SUP-03
+SKU-030,235830.0,0.004,0.9612,C,47,Sugar 5kg,Packaged Foods,SUP-10
+SKU-007,232921.0,0.0039,0.9651,C,48,Talc Powder 300g,Personal Care,SUP-07
+SKU-022,228360.0,0.0038,0.9689,C,49,Atta Whole Wheat 10kg,Packaged Foods,SUP-02
+SKU-005,224167.0,0.0038,0.9727,C,50,Fluoride Toothpaste 200g,Personal Care,SUP-05
+SKU-045,219483.0,0.0037,0.9764,C,51,Non-stick Tawa,Kitchen Appliances,SUP-05
+SKU-013,204670.0,0.0034,0.9798,C,52,Dishwash Gel 750ml,Home Care,SUP-03
+SKU-012,203580.0,0.0034,0.9832,C,53,Liquid Detergent 2L,Home Care,SUP-02
+SKU-058,179118.0,0.003,0.9863,C,54,Smart Plug 16A,Electrical & Lighting,SUP-08
+SKU-021,169158.0,0.0028,0.9891,C,55,Basmati Rice 5kg,Packaged Foods,SUP-01
+SKU-038,167090.0,0.0028,0.9919,C,56,Energy Drink 250ml x6,Beverages,SUP-08
+SKU-050,145250.0,0.0024,0.9944,C,57,Gas Lighter,Kitchen Appliances,SUP-10
+SKU-010,143400.0,0.0024,0.9968,C,58,Shaving Foam 200g,Personal Care,SUP-10
+SKU-003,96744.0,0.0016,0.9984,C,59,Neem Soap 4x125g,Personal Care,SUP-03
+SKU-031,95504.0,0.0016,1.0,C,60,Tea Premium 1kg,Beverages,SUP-01

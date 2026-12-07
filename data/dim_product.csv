@@ -1,0 +1,61 @@
+sku_id,product_name,category,supplier_id,unit_price,unit_cost,moq_units,case_pack
+SKU-001,Herbal Shampoo 340ml,Personal Care,SUP-01,284.0,192.28,300,24
+SKU-002,Aloe Face Wash 150ml,Personal Care,SUP-02,309.0,219.59,300,24
+SKU-003,Neem Soap 4x125g,Personal Care,SUP-03,87.0,64.97,300,24
+SKU-004,Coconut Hair Oil 500ml,Personal Care,SUP-04,281.0,202.93,300,24
+SKU-005,Fluoride Toothpaste 200g,Personal Care,SUP-05,97.0,65.82,300,24
+SKU-006,Body Lotion 400ml,Personal Care,SUP-06,168.0,124.4,300,24
+SKU-007,Talc Powder 300g,Personal Care,SUP-07,247.0,179.56,300,24
+SKU-008,Deodorant Spray 150ml,Personal Care,SUP-08,189.0,122.76,300,24
+SKU-009,Hand Wash Refill 750ml,Personal Care,SUP-09,221.0,138.85,300,24
+SKU-010,Shaving Foam 200g,Personal Care,SUP-10,300.0,210.63,300,24
+SKU-011,Detergent Powder 4kg,Home Care,SUP-01,474.0,315.73,250,12
+SKU-012,Liquid Detergent 2L,Home Care,SUP-02,585.0,430.62,250,12
+SKU-013,Dishwash Gel 750ml,Home Care,SUP-03,485.0,312.97,250,12
+SKU-014,Floor Cleaner 2L,Home Care,SUP-04,323.0,202.1,250,12
+SKU-015,Toilet Cleaner 1L,Home Care,SUP-05,160.0,113.41,250,12
+SKU-016,Glass Cleaner 500ml,Home Care,SUP-06,467.0,348.28,250,12
+SKU-017,Fabric Softener 1L,Home Care,SUP-07,249.0,166.37,250,12
+SKU-018,Dish Bar 3x200g,Home Care,SUP-08,324.0,208.86,250,12
+SKU-019,Mosquito Repellent Refill,Home Care,SUP-09,148.0,100.91,250,12
+SKU-020,Air Freshener 240ml,Home Care,SUP-10,198.0,140.0,250,12
+SKU-021,Basmati Rice 5kg,Packaged Foods,SUP-01,466.0,339.36,200,10
+SKU-022,Atta Whole Wheat 10kg,Packaged Foods,SUP-02,692.0,457.14,200,10
+SKU-023,Instant Noodles 12-pack,Packaged Foods,SUP-03,806.0,584.04,200,10
+SKU-024,Cooking Oil 5L,Packaged Foods,SUP-04,423.0,278.12,200,10
+SKU-025,Toor Dal 1kg,Packaged Foods,SUP-05,677.0,432.04,200,10
+SKU-026,Breakfast Oats 1kg,Packaged Foods,SUP-06,262.0,162.69,200,10
+SKU-027,Tomato Ketchup 1kg,Packaged Foods,SUP-07,767.0,541.83,200,10
+SKU-028,Biscuits Family Pack,Packaged Foods,SUP-08,696.0,502.16,200,10
+SKU-029,Spice Mix Masala 500g,Packaged Foods,SUP-09,485.0,336.56,200,10
+SKU-030,Sugar 5kg,Packaged Foods,SUP-10,210.0,133.33,200,10
+SKU-031,Tea Premium 1kg,Beverages,SUP-01,508.0,346.07,300,12
+SKU-032,Instant Coffee 200g,Beverages,SUP-02,448.0,322.31,300,12
+SKU-033,Fruit Juice 1L x6,Beverages,SUP-03,488.0,337.68,300,12
+SKU-034,Health Drink 1kg,Beverages,SUP-04,444.0,292.82,300,12
+SKU-035,Packaged Water 1L x12,Beverages,SUP-05,138.0,93.39,300,12
+SKU-036,Soft Drink 2L x6,Beverages,SUP-06,244.0,164.24,300,12
+SKU-037,Green Tea 100 bags,Beverages,SUP-07,615.0,400.0,300,12
+SKU-038,Energy Drink 250ml x6,Beverages,SUP-08,154.0,101.11,300,12
+SKU-039,Buttermilk 200ml x12,Beverages,SUP-09,290.0,204.75,300,12
+SKU-040,Lemon Squash 750ml,Beverages,SUP-10,443.0,319.8,300,12
+SKU-041,Mixer Grinder 750W,Kitchen Appliances,SUP-01,2575.0,1732.54,40,2
+SKU-042,Electric Kettle 1.5L,Kitchen Appliances,SUP-02,3121.0,2002.77,40,2
+SKU-043,Induction Cooktop,Kitchen Appliances,SUP-03,233.0,147.19,40,2
+SKU-044,Pressure Cooker 5L,Kitchen Appliances,SUP-04,2787.0,1895.28,40,2
+SKU-045,Non-stick Tawa,Kitchen Appliances,SUP-05,739.0,506.32,40,2
+SKU-046,Sandwich Maker,Kitchen Appliances,SUP-06,706.0,501.63,40,2
+SKU-047,Hand Blender 300W,Kitchen Appliances,SUP-07,1778.0,1190.43,40,2
+SKU-048,Rice Cooker 1.8L,Kitchen Appliances,SUP-08,1251.0,878.12,40,2
+SKU-049,Steel Water Bottle 1L,Kitchen Appliances,SUP-09,1471.0,928.78,40,2
+SKU-050,Gas Lighter,Kitchen Appliances,SUP-10,581.0,432.87,40,2
+SKU-051,LED Bulb 9W x4,Electrical & Lighting,SUP-01,2373.0,1687.11,60,6
+SKU-052,LED Batten 20W,Electrical & Lighting,SUP-02,779.0,581.13,60,6
+SKU-053,Extension Board 4-socket,Electrical & Lighting,SUP-03,2051.0,1462.76,60,6
+SKU-054,Ceiling Fan 1200mm,Electrical & Lighting,SUP-04,1234.0,808.75,60,6
+SKU-055,Table Lamp LED,Electrical & Lighting,SUP-05,359.0,264.7,60,6
+SKU-056,Emergency Light,Electrical & Lighting,SUP-06,1250.0,807.88,60,6
+SKU-057,AA Batteries 10-pack,Electrical & Lighting,SUP-07,879.0,611.17,60,6
+SKU-058,Smart Plug 16A,Electrical & Lighting,SUP-08,558.0,408.1,60,6
+SKU-059,Wall Switch Set,Electrical & Lighting,SUP-09,2001.0,1427.77,60,6
+SKU-060,LED Strip 5m,Electrical & Lighting,SUP-10,1192.0,836.25,60,6

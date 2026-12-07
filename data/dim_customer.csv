@@ -1,0 +1,121 @@
+customer_id,customer_type,warehouse_id
+CUST-001,Modern Trade,WH-HYD
+CUST-002,Supermarket,WH-HYD
+CUST-003,Supermarket,WH-HYD
+CUST-004,Supermarket,WH-HYD
+CUST-005,Supermarket,WH-HYD
+CUST-006,Kirana Store,WH-HYD
+CUST-007,Kirana Store,WH-HYD
+CUST-008,Supermarket,WH-HYD
+CUST-009,Kirana Store,WH-HYD
+CUST-010,Kirana Store,WH-HYD
+CUST-011,Supermarket,WH-HYD
+CUST-012,Modern Trade,WH-HYD
+CUST-013,Supermarket,WH-HYD
+CUST-014,E-commerce,WH-HYD
+CUST-015,Supermarket,WH-HYD
+CUST-016,Modern Trade,WH-HYD
+CUST-017,E-commerce,WH-HYD
+CUST-018,E-commerce,WH-HYD
+CUST-019,Modern Trade,WH-HYD
+CUST-020,Modern Trade,WH-HYD
+CUST-021,Kirana Store,WH-HYD
+CUST-022,Modern Trade,WH-HYD
+CUST-023,Supermarket,WH-HYD
+CUST-024,Kirana Store,WH-HYD
+CUST-025,Kirana Store,WH-HYD
+CUST-026,Modern Trade,WH-HYD
+CUST-027,Kirana Store,WH-HYD
+CUST-028,Kirana Store,WH-HYD
+CUST-029,Kirana Store,WH-HYD
+CUST-030,Supermarket,WH-HYD
+CUST-031,Supermarket,WH-BLR
+CUST-032,Kirana Store,WH-BLR
+CUST-033,Kirana Store,WH-BLR
+CUST-034,Supermarket,WH-BLR
+CUST-035,Kirana Store,WH-BLR
+CUST-036,Kirana Store,WH-BLR
+CUST-037,Kirana Store,WH-BLR
+CUST-038,Kirana Store,WH-BLR
+CUST-039,Kirana Store,WH-BLR
+CUST-040,Supermarket,WH-BLR
+CUST-041,E-commerce,WH-BLR
+CUST-042,E-commerce,WH-BLR
+CUST-043,Kirana Store,WH-BLR
+CUST-044,Kirana Store,WH-BLR
+CUST-045,Kirana Store,WH-BLR
+CUST-046,Modern Trade,WH-BLR
+CUST-047,Kirana Store,WH-BLR
+CUST-048,Modern Trade,WH-BLR
+CUST-049,Kirana Store,WH-BLR
+CUST-050,Kirana Store,WH-BLR
+CUST-051,Supermarket,WH-BLR
+CUST-052,Modern Trade,WH-BLR
+CUST-053,Supermarket,WH-BLR
+CUST-054,Kirana Store,WH-BLR
+CUST-055,Modern Trade,WH-BLR
+CUST-056,Supermarket,WH-BLR
+CUST-057,Kirana Store,WH-BLR
+CUST-058,Supermarket,WH-BLR
+CUST-059,Modern Trade,WH-BLR
+CUST-060,Supermarket,WH-BLR
+CUST-061,E-commerce,WH-CHN
+CUST-062,Supermarket,WH-CHN
+CUST-063,E-commerce,WH-CHN
+CUST-064,Modern Trade,WH-CHN
+CUST-065,Kirana Store,WH-CHN
+CUST-066,Modern Trade,WH-CHN
+CUST-067,Modern Trade,WH-CHN
+CUST-068,E-commerce,WH-CHN
+CUST-069,Supermarket,WH-CHN
+CUST-070,Kirana Store,WH-CHN
+CUST-071,Supermarket,WH-CHN
+CUST-072,Kirana Store,WH-CHN
+CUST-073,Supermarket,WH-CHN
+CUST-074,Kirana Store,WH-CHN
+CUST-075,Kirana Store,WH-CHN
+CUST-076,Kirana Store,WH-CHN
+CUST-077,Kirana Store,WH-CHN
+CUST-078,Modern Trade,WH-CHN
+CUST-079,Modern Trade,WH-CHN
+CUST-080,Kirana Store,WH-CHN
+CUST-081,Kirana Store,WH-CHN
+CUST-082,E-commerce,WH-CHN
+CUST-083,Supermarket,WH-CHN
+CUST-084,Supermarket,WH-CHN
+CUST-085,Supermarket,WH-CHN
+CUST-086,Kirana Store,WH-CHN
+CUST-087,Kirana Store,WH-CHN
+CUST-088,Modern Trade,WH-CHN
+CUST-089,Kirana Store,WH-CHN
+CUST-090,Kirana Store,WH-CHN
+CUST-091,E-commerce,WH-MUM
+CUST-092,Modern Trade,WH-MUM
+CUST-093,Supermarket,WH-MUM
+CUST-094,Kirana Store,WH-MUM
+CUST-095,Kirana Store,WH-MUM
+CUST-096,Supermarket,WH-MUM
+CUST-097,Supermarket,WH-MUM
+CUST-098,E-commerce,WH-MUM
+CUST-099,Kirana Store,WH-MUM
+CUST-100,Kirana Store,WH-MUM
+CUST-101,Modern Trade,WH-MUM
+CUST-102,Kirana Store,WH-MUM
+CUST-103,E-commerce,WH-MUM
+CUST-104,Modern Trade,WH-MUM
+CUST-105,Kirana Store,WH-MUM
+CUST-106,Kirana Store,WH-MUM
+CUST-107,E-commerce,WH-MUM
+CUST-108,Modern Trade,WH-MUM
+CUST-109,E-commerce,WH-MUM
+CUST-110,Supermarket,WH-MUM
+CUST-111,Modern Trade,WH-MUM
+CUST-112,Kirana Store,WH-MUM
+CUST-113,Supermarket,WH-MUM
+CUST-114,Kirana Store,WH-MUM
+CUST-115,Kirana Store,WH-MUM
+CUST-116,Supermarket,WH-MUM
+CUST-117,Kirana Store,WH-MUM
+CUST-118,Modern Trade,WH-MUM
+CUST-119,Supermarket,WH-MUM
+CUST-120,Kirana Store,WH-MUM

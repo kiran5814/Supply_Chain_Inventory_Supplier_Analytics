@@ -1,0 +1,30 @@
+kpi,value
+Order lines (2025),15658.0
+OTIF %,0.8850427896283051
+On-time %,0.8937923106399285
+In-full %,0.9707497764720909
+Fill rate % (units),0.9416645980353914
+Revenue (INR),56483598.0
+Lost sales (INR),2976614.0
+OTIF % Oct-Nov (festive),0.8173309178743962
+OTIF % rest of year,0.9032075166045683
+COGS (INR),38771954.11
+Average inventory value (INR),8753349.292500002
+Inventory turnover (x),4.429385006173622
+Days inventory outstanding,82.40421627184529
+"Stock-out days, A items",953.0
+Lost sales share from A items,0.9032350180439923
+Lost sales from SUP-04/SUP-08 SKUs (INR),1873146.0
+Share of lost sales from SUP-04/SUP-08 SKUs,0.6292875058707645
+A items: current average stock (INR),3308564.2034166665
+A items: target average stock (INR),4267933.159643763
+A items: extra stock needed (INR),959368.9562270963
+A items: yearly carrying cost of extra stock @20% (INR),191873.79124541927
+A items: gross margin lost to stock-outs 2025 (INR),860063.64
+Planner rows MOQ-bound (of 240),153.0
+Average stock forced by MOQs (INR),2761672.0692504556
+MOQ-forced stock as % of average inventory,0.3154988995602742
+Yearly carrying cost of MOQ-forced stock @20% (INR),552334.4138500912
+"Forecast MAPE, 3-month moving average",0.14021318784810058
+"Forecast MAPE, seasonal-index method",0.0974365892077052
+YoY unit growth 2025 vs 2024,0.10969442968734633

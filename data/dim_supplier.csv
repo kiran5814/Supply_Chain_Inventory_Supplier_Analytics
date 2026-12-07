@@ -1,0 +1,11 @@
+supplier_id,supplier_name,supplier_city,contracted_lead_time_days,payment_terms_days
+SUP-01,Supplier 01,Pune,10,30
+SUP-02,Supplier 02,Chennai,8,30
+SUP-03,Supplier 03,Hyderabad,7,45
+SUP-04,Supplier 04,Delhi,18,30
+SUP-05,Supplier 05,Ahmedabad,12,60
+SUP-06,Supplier 06,Bengaluru,9,30
+SUP-07,Supplier 07,Kolkata,14,45
+SUP-08,Supplier 08,Ludhiana,21,30
+SUP-09,Supplier 09,Coimbatore,10,30
+SUP-10,Supplier 10,Indore,12,45
