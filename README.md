@@ -1,12 +1,21 @@
-# Supply Chain Inventory & Supplier Performance Analytics
+# Supply chain analytics | Inventory and supplier performance
 
-**Excel (VBA) · SQL Server · Power BI · Python · Lean Six Sigma (DMAIC)**
+**Python · SQL Server · Excel and VBA · Power BI design**
 
-An end-to-end supply chain analytics project for a fictional consumer-goods distributor with 4 warehouses, 60 SKUs and 10 suppliers. It measures customer service (OTIF), supplier performance and inventory health, finds the root causes of stock-outs and excess stock, and designs a better reorder policy with an Excel model that a planner can run every week with one macro.
+Why did a simulated distributor miss its service target while holding 82 days of inventory? I compared delivery timing, supplier reliability and stock availability across 60 SKUs and four warehouses. The results suggest testing stock reallocation before increasing every reorder point.
 
-![Excel dashboard](charts/00_excel_dashboard.png)
+![Inventory dashboard](charts/00_excel_dashboard.png)
 
----
+| 2025 result | What it means for a planner |
+|---|---|
+| 88.50% OTIF across 15,658 order lines | Delivery on time and in full missed the 95% target by 6.50 percentage points. |
+| 81.73% OTIF in October and November | Review lead times and demand assumptions ahead of the seasonal peak. |
+| ₹2,976,614 estimated lost sales | Short units × price, assuming unmet orders are lost. This measures exposure under the simulation. |
+| 62.93% of estimated losses on SKUs linked to SUP-04 and SUP-08 | Investigate those suppliers first. The share alone does not establish causation. |
+
+[Excel planner](excel/SCM_Inventory_Supplier_Analytics.xlsx) · [KPI calculations](python/analysis.py) · [SQL analysis](sql/04_kpi_analysis.sql) · [Supplier scorecard](outputs/supplier_scorecard.csv) · [Power BI guide](powerbi/POWER_BI_GUIDE.md)
+
+Run `python verify.py` with standard Python 3 to check the saved service and loss metrics without regenerating data. The Power BI deliverable is a build guide. The optional VBA module is separate from the macro-free workbook.
 
 ## 1. Business problem (Define)
 
@@ -19,7 +28,7 @@ An end-to-end supply chain analytics project for a fictional consumer-goods dist
 
 ## 2. Dataset
 
-Real supply chain data is confidential, so the data is **simulated** with [`python/generate_data.py`](python/generate_data.py). It is not random numbers: the script runs a day-by-day inventory model. Customer demand has seasonality (Diwali peak in Oct–Nov, summer peak for beverages), 10% yearly growth and lumpy order sizes. Warehouses ship from on-hand stock and lose the sale when they run out. Stock is replenished with the company's **current rule** (reorder at 20 days of average demand, order 45 days or the supplier MOQ, whichever is larger). Suppliers have contracted lead times, and two of them are unreliable.
+The data is **simulated** with [`python/generate_data.py`](python/generate_data.py). The script runs a day-by-day inventory model. Customer demand has seasonality (Diwali peak in Oct–Nov, summer peak for beverages), 10% yearly growth and lumpy order sizes. Warehouses ship from on-hand stock and lose the sale when they run out. Stock is replenished with the company's **current rule** (reorder at 20 days of average demand, order 45 days or the supplier MOQ, whichever is larger). Suppliers have contracted lead times, and two of them are unreliable.
 
 | Table | Rows | Grain |
 |---|---:|---|
@@ -53,7 +62,7 @@ Every key number is computed three ways (Python, SQL and Excel formulas) and the
 - Most failures are **late** deliveries (on-time 89.4%), not short ones (in-full 97.1%).
 - **Chennai** has the lowest on-time rate (**84.4%** vs 89.7–92.0% in the other warehouses), which points to its transport partner.
 
-### 4.2 Two suppliers cause most of the lost sales
+### 4.2 Two suppliers account for most of the exposure
 ![Supplier on-time](charts/02_supplier_on_time.png)
 ![Lost sales by supplier](charts/03_lost_sales_by_supplier.png)
 
@@ -149,3 +158,8 @@ Supply-Chain-Inventory-Supplier-Analytics/
 ## 11. Skills demonstrated
 
 Supply chain KPIs (OTIF, fill rate, lead time, inventory turnover, DIO, days of supply) · inventory optimisation (ABC, safety stock, reorder point, EOQ, MOQ) · supplier performance management · demand forecasting (moving average, seasonal index, FORECAST.ETS, MAPE) · Excel (SUMIFS, COUNTIFS, AVERAGEIFS, SUMPRODUCT, INDEX-MATCH, named ranges, scenario levers, charts) · VBA macros · SQL Server (CTEs, window functions, views) · Power BI (star schema, DAX) · Python (pandas, matplotlib) · Lean Six Sigma DMAIC, Pareto, 5 Whys · Agile sprints · design thinking.
+
+
+---
+
+**Katta Satya Chandra Kiran** · [Portfolio](https://kiran5814.github.io/) · [LinkedIn](https://www.linkedin.com/in/satya-chandra-kiran-katta-b49a84286)
