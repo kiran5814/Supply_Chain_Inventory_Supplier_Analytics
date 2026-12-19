@@ -162,4 +162,4 @@ Supply chain KPIs (OTIF, fill rate, lead time, inventory turnover, DIO, days of 
 
 ---
 
-**Katta Satya Chandra Kiran** · [Portfolio](https://kiran5814.github.io/) · [LinkedIn](https://www.linkedin.com/in/satya-chandra-kiran-katta-b49a84286)
+**Katta Satya Chandra Kiran** · [Portfolio](https://kiran5814.github.io/) · [LinkedIn](https://www.linkedin.com/in/satya-chandra-kiran-katta/)
